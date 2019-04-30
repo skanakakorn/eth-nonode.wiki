@@ -1,2 +1,3 @@
 * [[Metamask Setup|Metamask-Setup]]
-* [[First Contract|First-Contract]]
+* [[Tweeter DAPP|Tweeter-DAPPS]]
+* [[Creating your own currencies|Creating-your-currencies]]
