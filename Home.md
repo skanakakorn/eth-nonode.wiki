@@ -4,7 +4,7 @@ Welcome to the eth-nonode wiki!
 
 If you have trouble with the link above, use this https://tinyurl.com/y3u9qzbg
 
-* [Metamask setup](https://medium.com/crowdbotics/building-ethereum-dapps-with-meta-mask-9bd0685dfd57)
+* [Metamask setup](https://medium.com/crowdbotics/building-ethereum-dapps-with-meta-mask-9bd0685dfd57) Connect your MetaMask to Ropsten test network.
 
 * What is crypto wallet ?
 
