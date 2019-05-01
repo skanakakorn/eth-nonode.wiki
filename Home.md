@@ -4,18 +4,20 @@ Welcome to the eth-nonode wiki!
 
 If you have trouble with the link above, use this link: https://tinyurl.com/y3u9qzbg
 
+* What is public/private key?
+
 * [[Metamask Setup|Metamask-Setup]]
 
-* What is crypto wallet ?
+* What is crypto wallet?
 
 * Fund your wallet.
-
-* Using MyCrypto web application
 
 * Using Remix IDE
 
 * Running your first contract: Message Storage.
 
+* Using MyCrypto web application
 
+* Ethereum book https://github.com/ethereumbook/ethereumbook
 
  
