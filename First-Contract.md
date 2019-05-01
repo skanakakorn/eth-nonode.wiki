@@ -58,11 +58,10 @@ Use this link https://mycrypto.com. Access your wallet via MetaMask
 * How do you figure out which block has your transaction ?
 
 ### Programming Exercise
-* Write a Contract called "Math" that has function multiply. The function would look like this
+* Write a Contract called "Math1" that has function multiply. The function would look like this
 ```
     function multiply(int a, int b) constant returns(int retVal) {
         return a * b;
     }
 ```
-* From "Math" contract, add a function called `setBase(int baseVal)`. This would 
-set multiplication base. Add another function called mulbase(int param). This would multiply param with baseVal and return int. I.E, setBase(3) follow by mulbase(7) would return 21.
+* Write a contract called "Math2". Add a function called `setBase(int baseVal)`. This would set multiplication base. Add another function called mulbase(int param). This would multiply param with baseVal and return int. I.E, setBase(3) follow by mulbase(7) would return 21.
