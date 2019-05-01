@@ -54,6 +54,7 @@ Use this link https://mycrypto.com. Access your wallet via MetaMask
 ### Exercise
 * What is ABI ?
 * Why does a contract have an address ?
+* When does a contract generate transaction ?
 * What is your transaction ID or number ?
 * How do you figure out which block has your transaction ?
 
