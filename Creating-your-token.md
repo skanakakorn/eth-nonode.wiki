@@ -6,3 +6,10 @@ The most important functions are transfer, balanceOf, and the Transfer event.
 [Here is a simple implementation of that standard](https://github.com/skanakakorn/eth-nonode/blob/master/token/simple_token.sol)
 
 Other versions of tokens are in "token" directory of the source code repository.
+
+### Exercise
+1. Deploy simple_token.sol contract on ropsten network.
+2. Add the new token to your MetaMask wallet.
+3. Add the new token to your MyCrypto wallet.
+4. Ask the person next to you for a wallet address and his token address.
+5. Give some tokens to the person next to you.
