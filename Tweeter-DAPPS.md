@@ -1,5 +1,5 @@
 Here we are going to implement tweeter using Ethereum contract.
-[Tweeter Contract](https://github.com/skanakakorn/eth-nonode/blob/master/tweet_storage.sol)
+[Tweeter Contract](https://github.com/skanakakorn/eth-nonode/blob/master/contracts/tweet_storage.sol)
 The file is named tweet_storage.sol.
 
 ### Exercise
@@ -9,7 +9,7 @@ The file is named tweet_storage.sol.
 * Read tweet id 1
 
 Now we want to associate sender's address with some name. Therefore we need name registration system.
-Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-nonode/blob/master/name_registry.sol).
+Please take a look at [name registry contract name_registry.sol](https://github.com/skanakakorn/eth-nonode/blob/master/contracts/name_registry.sol).
 
 ### Exercise
 1. Register at least 3 names.
@@ -18,7 +18,7 @@ Please take a look at [name registry contract name_registry.sol](https://github.
 3. Use adminUnregister to unregister someone. Execute contract
 as admin and not admin.
 
-With name registration we need new contract [tweet_storage2.sol](https://github.com/skanakakorn/eth-nonode/blob/master/tweet_storage2.sol)
+With name registration we need new contract [tweet_storage2.sol](https://github.com/skanakakorn/eth-nonode/blob/master/contracts/tweet_storage2.sol)
 
 ### Exercise with tweet_storage2
 1. Tweet some messages from accounts registered with the name registry.
