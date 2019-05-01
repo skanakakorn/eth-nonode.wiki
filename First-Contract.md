@@ -49,13 +49,15 @@ abi = [{"constant":false,"inputs":[{"name":"s","type":"string"}],"name":"set","o
 * Check if your message is correct using get method.
 
 ## Interacting with smart contract via mycrypto
-Use this link https://mycrypto.com
+Use this link https://mycrypto.com. Access your wallet via MetaMask
 
 ### Exercise
 * What is ABI ?
 * Why does a contract have an address ?
 * What is your transaction ID or number ?
 * How do you figure out which block has your transaction ?
+
+### Programming Exercise
 * Write a Contract called "Math" that has function multiply. The function would look like this
 ```
     function multiply(int a, int b) constant returns(int retVal) {
