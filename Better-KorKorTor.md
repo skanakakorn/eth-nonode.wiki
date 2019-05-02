@@ -2,7 +2,7 @@
 * https://github.com/skanakakorn/eth-nonode/blob/master/betterKorKorTor/Vote1.sol
 * https://github.com/skanakakorn/eth-nonode/blob/master/betterKorKorTor/Ownable.sol
 
-###Exercise
+### Exercise
 
 1. Ensure only contract owner can add candidate, change candidate name.
 Test it.
