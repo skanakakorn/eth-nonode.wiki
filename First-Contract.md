@@ -47,6 +47,8 @@ abi = [{"constant":false,"inputs":[{"name":"s","type":"string"}],"name":"set","o
 ### Lab 1
 * Change message using set method.
 * Check if your message is correct using get method.
+* Use this contract address with injected web3 0x165bba1094f37203ab46b0107f9050ac84b5cf30. Use get method. What's the string do you get?
+* Why is it different from the string you set in other contract?
 
 ## Interacting with smart contract via mycrypto
 Use this link https://mycrypto.com. Access your wallet via MetaMask
