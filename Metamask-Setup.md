@@ -5,3 +5,4 @@
 * Connect your MetaMask to Ropsten test network.
 * Add ether to your wallet https://faucet.ropsten.be/
 * Check your transaction on ropsten test network. https://ropsten.etherscan.io/
+* Turn off privacy mode in MetaMask.
