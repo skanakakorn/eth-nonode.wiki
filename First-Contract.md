@@ -27,7 +27,7 @@ This is stored in a file called contract_1st.sol.
 ### Compiling your first contract.
 
 You can compile contract via various means. For now, use Remix IDE.
-https://remix.ethereum.org/#optimize=false&version=soljson-v0.5.7+commit.6da8b019.js
+https://remix.ethereum.org/#optimize=false&version=soljson-v0.4.10+commit.f0d539ae.js
 
 Copy the contract code to the window of compiler.
 
