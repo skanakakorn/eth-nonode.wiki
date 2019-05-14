@@ -36,14 +36,6 @@ Notice the contract address ? You’ll need it. Save it somewhere.
 Verify that contract has been created.
 On test net, goto https://ropsten.etherscan.io/
 
-### Interacting with your 1st contract 
-
-Replace this abi with the correct abi from the “Interface” output of online
-compiler.
-```javascript
-abi = [{"constant":false,"inputs":[{"name":"s","type":"string"}],"name":"set","outputs":[],"type":"function"},{"constant":true,"inputs":[],"name":"get","outputs":[{"name":"retVal","type":"string"}],"type":"function"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":false,"name":"s","type":"string"}],"name":"Set","type":"event"}]
-```
-
 ### Lab 1
 * Change message using set method.
 * Check if your message is correct using get method.
